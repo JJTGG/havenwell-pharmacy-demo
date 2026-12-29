@@ -1,5 +1,13 @@
 # Havenwell Pharmacy Demo
 
+> **Portfolio demo:** fictional pharmacy website, not a healthcare or medicine-ordering service.
+
+[Live project](https://havenwell-pharmacy-demo.vercel.app)
+
+![havenwell-pharmacy-demo public interface](docs/portfolio/havenwell-pharmacy-demo-portfolio-2026-12-29.jpg)
+
+*Public interface captured 29 December 2026.*
+
 A fictional community-pharmacy website concept built by **TGG HUB** to demonstrate clear service information, accessible navigation, responsible health-related communication and a considered customer experience.
 
 **Havenwell Pharmacy is a portfolio concept, not a verified operating pharmacy.**
